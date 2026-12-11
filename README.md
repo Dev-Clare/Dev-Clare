@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="banner.jpeg" alt="DEV-CLARE Banner" width="100%" />
+  <img src="Banner.jpeg" alt="DEV-CLARE Banner" width="100%" />
 
   <br/><br/>
 
@@ -41,6 +41,39 @@
 | **Python Automation & Tooling** | `92%` <progress value="92" max="100"></progress> | `92%` |
 | **Kotlin & Java (Android / LSPosed)** | `90%` <progress value="90" max="100"></progress> | `90%` |
 | **C / C++ & Low-Level Toolchain** | `88%` <progress value="88" max="100"></progress> | `88%` |
+
+---
+
+### 🎯 Skill Rings Overview
+
+<div align="center">
+  <img src="skill-ring.png" alt="DEV-CLARE Skill Rings" width="100%" />
+</div>
+
+<br/>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 My Stats &amp; Focus</h3>
+      <ul>
+        <li><b>Core Focus:</b> Android Kernel &amp; Custom ROM</li>
+        <li><b>Partitions:</b> EROFS, EXT4, F2FS, Super Image</li>
+        <li><b>Root &amp; Hooks:</b> KernelSU, LSPosed, RRO Overlay</li>
+        <li><b>CI &amp; Scripting:</b> GitHub Actions, Bash, Python</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Quick Highlights</h3>
+      <ul>
+        <li><b>Custom Kernel:</b> Automated Clang/GCC builds</li>
+        <li><b>ROM Porting:</b> Bytecode, overlay &amp; partition audit</li>
+        <li><b>Low-Level Tools:</b> Shell, Python, Kotlin &amp; Java</li>
+        <li><b>Status:</b> Active System &amp; Utility Tinkering</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
