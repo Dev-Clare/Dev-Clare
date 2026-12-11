@@ -1,6 +1,5 @@
 <div align="center">
 
-  <!-- Banner Utama -->
   <img src="banner.jpeg" alt="DEV-CLARE Banner" width="100%" />
 
   <br/><br/>
@@ -55,11 +54,3 @@
 - 🔧 **Custom ROM Porting:** Partition modding (`EROFS` / `EXT4`), vendor overlays, smali tinkering, and GSI optimizations.
 - 🐧 **Linux Kernel Development:** Kernel compilation, device-specific optimizations, and automated CI/CD build scripts.
 - 📱 **Android System Tools:** KernelSU modifications, LSPosed hooks, and utility automation.
-
----
-
-### 📊 Dev Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dev-Clare&theme=tokyonight-duo&hide_border=true&area=true" width="100%" />
-</div>
