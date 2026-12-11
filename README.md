@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="banner.jpeg" alt="DEV-CLARE Banner" width="100%" />
+  <img src="Banner.jpeg" alt="DEV-CLARE Banner" width="100%" />
 
   <br/><br/>
 
@@ -47,7 +47,7 @@
 ### 🎯 Skill Rings Overview
 
 <div align="center">
-  <img src="skill-ring.png" alt="DEV-CLARE Skill Rings" width="100%" />
+  <img src="Skill.png" alt="DEV-CLARE Skill Rings" width="100%" />
 </div>
 
 <br/>
