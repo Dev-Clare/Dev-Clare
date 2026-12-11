@@ -1,13 +1,18 @@
 <div align="center">
 
+  <!-- Banner Utama -->
+  <img src="banner.jpeg" alt="DEV-CLARE Banner" width="100%" />
+
+  <br/><br/>
+
   # ⚡ DEV-CLARE
   **Android Kernel & Custom ROM Developer | Low-Level System Tinkerer**
 
   <p>
-    <a href="https://t.me/sammyadityanto">
+    <a href="https://t.me/sammyadityanto" target="_blank">
       <img src="https://img.shields.io/badge/Telegram-@sammyadityanto-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
     </a>
-    <a href="https://github.com/Dev-Clare">
+    <a href="https://github.com/Dev-Clare" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-Dev--Clare-181717?style=for-the-badge&logo=github&logoColor=white" />
     </a>
   </p>
@@ -46,15 +51,15 @@
 
 ---
 
-### 🏆 Trophies & Stats
+### 🚀 Focus & Projects
+- 🔧 **Custom ROM Porting:** Partition modding (`EROFS` / `EXT4`), vendor overlays, smali tinkering, and GSI optimizations.
+- 🐧 **Linux Kernel Development:** Kernel compilation, device-specific optimizations, and automated CI/CD build scripts.
+- 📱 **Android System Tools:** KernelSU modifications, LSPosed hooks, and utility automation.
+
+---
+
+### 📊 Dev Activity
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dev-Clare&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Dev-Clare&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Clare&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dev-Clare&theme=tokyonight-duo&hide_border=true&area=true" width="100%" />
 </div>
