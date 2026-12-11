@@ -4,8 +4,8 @@
 
   <br/><br/>
 
-  # ⚡ DEV-CLARE
-  **Android Kernel & Custom ROM Developer | Low-Level System Tinkerer**
+  # ⚡ Hi Im Sammy From The Long Agung
+  **Android Kernel & Custom ROM Developer | Low-Level System Tinkerer Application Expert Studio Hardcode Decode**
 
   <p>
     <a href="https://t.me/sammyadityanto" target="_blank">
