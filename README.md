@@ -20,7 +20,31 @@
 
 ---
 
-### 🛠️ Skills & Stack
+### 🏆 Trophies & Milestones
+
+| 🏆 Trophy / Badge | Status | Category |
+| :--- | :---: | :--- |
+| 🥇 **Kernel & Boot Builder** | `GOLD` | Custom Linux Kernel & CI Workflows |
+| 🏆 **ROM & Partition Master** | `GOLD` | One UI Porting, EROFS / EXT4 / F2FS |
+| 🏅 **Bytecode & Overlay Tinkerer** | `PRO` | Smali Patching, RRO Overlays, LSPosed |
+| 🎖️ **Root & System Utility Dev** | `PRO` | KernelSU Modules & Android Apps |
+
+---
+
+### 📊 Skill Proficiency
+
+| Skill / Domain | Proficiency | Level |
+| :--- | :--- | :---: |
+| **Shell / Bash & Partition Scripting** | `98%` <progress value="98" max="100"></progress> | `98%` |
+| **Custom ROM Porting & System Modding** | `96%` <progress value="96" max="100"></progress> | `96%` |
+| **Linux Kernel Build & Debugging** | `94%` <progress value="94" max="100"></progress> | `94%` |
+| **Python Automation & Tooling** | `92%` <progress value="92" max="100"></progress> | `92%` |
+| **Kotlin & Java (Android / LSPosed)** | `90%` <progress value="90" max="100"></progress> | `90%` |
+| **C / C++ & Low-Level Toolchain** | `88%` <progress value="88" max="100"></progress> | `88%` |
+
+---
+
+### 🛠️ Tech Stack & Toolchain
 
 **Languages**
 <p>
@@ -57,11 +81,3 @@
   <img src="https://img.shields.io/badge/Apktool-1976D2?style=for-the-badge&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
 </p>
-
----
-
-### 🚀 Core Focus & Capabilities
-- **Custom ROM & Firmware Porting:** Unpacking/repacking dynamic partitions (`EROFS`, `EXT4`, `F2FS`), `fs_config` & `file_contexts` auditing, RRO overlays, and system APK / smali patching.
-- **Linux Kernel Engineering:** Building custom device kernels via Clang/GCC & GitHub Actions, tuning configurations, and debugging `pstore` / `logcat` logs.
-- **Android System & Root Tools:** Building KernelSU modules, LSPosed hooks, and system-level utility apps in Kotlin & Java.
-- **Automation & Scripting:** Automating build pipelines, partition scripts, and repetitive workflows using Python, Bash, and Shell.
